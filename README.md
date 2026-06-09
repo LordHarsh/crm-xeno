@@ -100,8 +100,8 @@ graph TD
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/yourusername/mini-crm.git
-cd mini-crm/backend
+git clone https://github.com/LordHarsh/crm-xeno.git
+cd crm-xeno/backend
 ```
 
 2. Install dependencies:
